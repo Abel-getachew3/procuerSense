@@ -1,0 +1,5 @@
+
+1. "Which supplier has the lowest price for laptops?"
+2. "Show me the price distribution across vendors."
+3. "Recommend the best supplier balancing price and rating."
+4. "When should I reorder if I use 50 units/month and have 120 in stock?"
